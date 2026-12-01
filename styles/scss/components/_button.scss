@@ -12,8 +12,8 @@
 
     &:hover {
         border: 1px solid transparent;
-        background: #214420;
-        color: #ffffff;
+        background: #FCC303;
+        color: #000000;
         cursor: pointer;
     }
 }
@@ -78,12 +78,13 @@
     right: 0;
     left: 0;
     z-index: 999999999;
-    background: #214420;
-    border: 1px solid #214420;
+    background: #FCC303;
+    border: 1px solid #FCC303;
     white-space: nowrap;
     text-align: center;
     border-radius: 0;
     transition: 0;
+    color: #000000;
     @include mq(large) {
         top: 50%;
         right: 0;
@@ -100,9 +101,9 @@
     }
 
     &:hover {
-        border: 1px solid #214420;
-        background: #214420;
-        color: #ffffff;
+        border: 1px solid #FCC303;
+        background: #FCC303;
+        color: #000000;
         cursor: pointer;
     }
 }
