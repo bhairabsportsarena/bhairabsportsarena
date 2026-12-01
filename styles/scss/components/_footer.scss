@@ -22,10 +22,10 @@
     }
 
     &__logo-wrap {
-        max-width: rem(70px);
+        max-width: rem(150px);
         width: 100%;
         @include mq(large) {
-            max-width: rem(80px);
+            max-width: rem(200px);
         }
     }
 

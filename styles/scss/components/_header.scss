@@ -14,10 +14,10 @@
     }
 
     &__logo-wrap {
-        max-width: rem(60px);
+        max-width: rem(150px);
         width: 100%;
         @include mq(large) {
-            max-width: rem(80px);
+            max-width: rem(250px);
         }
     }
 
@@ -67,7 +67,7 @@
         }
 
         &:hover {
-            color: #FCC303;
+            color: #000000;
             cursor: pointer;
         }
     }
@@ -85,7 +85,7 @@
         }
 
         &:hover {
-            color: #FCC303;
+            color: #000000;
             cursor: pointer;
         }
     }
